@@ -14,3 +14,7 @@ with this application.
 
 # Team Members
 
+* Hande Aydın
+* Eyüp Can Tuğrut
+* Damla Yıldırım
+* Serhat
