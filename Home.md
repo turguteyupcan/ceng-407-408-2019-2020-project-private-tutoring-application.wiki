@@ -21,5 +21,4 @@ with this application.
 
 #  
 Advisor: Roya Choupani
-
 Co-Advisor: Faris Serdar Taşel
