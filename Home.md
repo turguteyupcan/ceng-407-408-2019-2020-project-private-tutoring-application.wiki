@@ -18,3 +18,7 @@ with this application.
 * Eyüp Can Tuğrut
 * Damla Yıldırım
 * Serhat
+
+# 
+Advisor: Roya Choupani
+Co-Advisor: Faris Serdar Taşel
