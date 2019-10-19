@@ -19,6 +19,7 @@ with this application.
 * Damla Yıldırım
 * Serhat
 
-# 
+#  
 Advisor: Roya Choupani
+
 Co-Advisor: Faris Serdar Taşel
