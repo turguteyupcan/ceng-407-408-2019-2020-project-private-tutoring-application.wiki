@@ -6,7 +6,21 @@ Nowadays, people who want to give and receive private lessons cannot reach exact
 
 Several researches were carried out on the problem of taking and giving private lessons. In classgap et al.[1], training assignments for each person and each instructor is administered according to the review. The authors focused on developing a tutoring system with a web-based application. It is indicated that one should choose the appropriate teacher. In order to avoid any security problems during the selection, it is said that everything is paid attention and the trust of the person is gained. The adequacy of the number of trainers is mentioned. Transportation is also brought to the forefront, saving both time and money. All trainers have their own categories and capacity. The system can choose its own programmed time, it is also offered specific instructors. This software uses real data and the appropriate algorithm. According to some features, instructors are ranked. Using this algorithm, the system maps the appropriate instructor. This algorithm stops when mapped.
 
-# Private Tutoring Application
+# Private Tutoring
+
+## What is Private Tutoring?
+Private tutoring is usually kind of teaching given one to one and paid. It is one of the most effective methods used by everyone. It can also involve small groups of pupils. 
+
+If the student is in need of private lessons, his/her family will follow the student's situation and determines if there is a problem in the lessons according to the needs. Or the person can be an adult. According to his/her own situation, s/he sees the deficiencies and determines which information is missing. 
+
+One of the most important steps in the private lesson is identifying the need for information. In order to complete this need, a specialist instructor is needed. The trainer is selected for each branch. 
+
+In order for the tutoring to be efficient, both the instructor must be an expert or mastered in that subject. The selection of the instructor is determined according to the criteria such as the instructor's educational status, experience and ability to transfer information.
+
+## Who is tutoring?
+Most of private tuitions are provided by self-employed private tutors. Many of these tutors work independently, meaning that they enter into verbal or written contracts directly with parents, carers or adult students. Independent private tutors will often advertise their services.
+
+Other tutors are provided through private tuition agencies. Tuition agencies charge parents, carers and adult students a fee for finding them a tutor. This can be an introduction fee, commission for the duration of the tutoring contract, or both.
 
 ## What is Private Tutoring Application?
 Private Tutoring Application is the web aplication that allows anyone to find suitable lessons and persons for learning.
