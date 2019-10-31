@@ -9,7 +9,7 @@ Several researches were carried out on the problem of taking and giving private 
 # Private Tutoring Application
 
 ## What is Private Tutoring Application?
-Private Tutoring Application is the web aplication that allows anyone to find avaible lessons and persons for learning.
+Private Tutoring Application is the web aplication that allows anyone to find suitable lessons and persons for learning.
 
 ### References
 
