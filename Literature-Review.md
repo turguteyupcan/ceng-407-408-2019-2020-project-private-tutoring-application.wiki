@@ -27,7 +27,7 @@ Schools in the state education system also use the services of private tutors. T
 
 ## Where to Tutor?
 
-Private tutoring is usually given at the student’s home, the tutor’s home, a private tuition centre or on study centers. Lessons are either face-to-face (sometimes called ‘in person’ tuition) or online.
+Private tutoring is usually given at the student’s home, the tutor’s home, a private tuition centre or on study centers. Lessons are either face to face (sometimes called 'in person' tuition) or online.
 Online tuition is an increasingly popular option for tutoring children and adult students.
 
 ## What is Private Tutoring Application?
