@@ -17,7 +17,7 @@ One of the most important steps in the private lesson is identifying the need fo
 
 In order for the tutoring to be efficient, both the instructor must be an expert or mastered in that subject. The selection of the instructor is determined according to the criteria such as the instructor's educational status, experience and ability to transfer information.
 
-## Who is tutoring?
+## Who is Tutoring?
 Most of private tuitions are provided by self-employed private tutors. Many of these tutors work independently, meaning that they enter into verbal or written contracts directly with parents, carers or adult students. Independent private tutors will often advertise their services.
 
 Other tutors are provided through private tuition agencies. Tuition agencies charge parents, carers and adult students a fee for finding them a tutor. This can be an introduction fee, commission for the duration of the tutoring contract, or both.
@@ -30,7 +30,7 @@ Schools in the state education system also use the services of private tutors. T
 Private tutoring is usually given at the student’s home, the tutor’s home, a private tuition centre or on study centers. Lessons are either face to face (sometimes called 'in person' tuition) or online.
 Online tuition is an increasingly popular option for tutoring children and adult students.
 
-## Videoconference 
+# Videoconference 
 
 It is possible that private tutoring can be given by videoconference, not only face to face. When you wanted to take lessons that anyone teaches in your country or for some reasons if you are not avaible to go far away from house, videoconference is a good way to tutor.
 
@@ -40,14 +40,38 @@ Videoconferencing or videoconferencing is a telecommunications technology that a
 
 Face to face is like real conversation. For example, people who cannot attend a meeting can participate with a videoconferencing system. Both sides hear each other visually and audibly. All kinds of videoconferences can be used between students, teachers, soldiers, statesmen, etc. at all meetings.
 
-## Artifical Intelligence
+# Artifical Intelligence
 
 To recommend suitable lessons for users, we need to use artifical intelligence. So, what is it?
 
 Artificial intelligence is the ability of a computer or a computer-controlled robot to perform various activities in the same way as intelligent creatures. The acronym of artificial intelligence is AI, often used in computer science. Artificial intelligence studies generally focus on analyzing human thinking methods and developing similar artificial instructions.
+
+# File Sharing
+
+In our application, when tutor needs to share course notes, we need data sharing.
+
+File sharing is an application for online distribution or presentation to digital media such as computer programs, multimedia (audio, picture and video), documents or e-books. File sharing can be accomplished in a variety of ways. Storage, data transmission and distribution is achieved through manual sharing using removable media, central servers in computer networks, World Wide Web-based Hyperlink documents and distributed peer-to-peer networking.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/48491124/68034554-e95c9000-fcd2-11e9-8888-683c03c732e9.jpg">
+</p>
+
+# Chat
+
+For one to one lessons, tutors need to comminicate with each other to deal and find a middle way. Chatting is fast way to meet that need.
+
+Chat or online chat is a system of communication with the internet path seeker. Chat types can be found on the forums, on websites such as Facebook and other social networks. There are lots of chat types. Most commonley types are **Instant Messaging, ICQ** and **IRC**.
 
 ### References
 
 [1] Classgap, https://www.classgap.com/en
 
 [2] Success Makers, https://www.successmakers.org.uk/
+
+[3]QnapWorks, http://www.qnapworks.com/Features-File-Sharing.asp
+
+[4]Chat,
+
+[5] AI,
+
+[6] Videoconference
