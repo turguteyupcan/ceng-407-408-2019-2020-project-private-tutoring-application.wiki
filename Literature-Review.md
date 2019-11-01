@@ -22,9 +22,18 @@ Most of private tuitions are provided by self-employed private tutors. Many of t
 
 Other tutors are provided through private tuition agencies. Tuition agencies charge parents, carers and adult students a fee for finding them a tutor. This can be an introduction fee, commission for the duration of the tutoring contract, or both.
 
+A third provider of private tuition are private tuition centres. These centres are sometimes run on a franchise model. Well-known examples of private tuition centres in the UK are Kumon, Explore Learning and Magikats. Tuition in these centres is normally provided to small groups of learners.
+Schools in the state education system also use the services of private tutors. These tutors are usually provided by private tuition agencies or educational charities such as Action Tutoring.[2]
+
+## Where to Tutor?
+
+Private tutoring is usually given at the student’s home, the tutor’s home, a private tuition centre or on study centers. Lessons are either face-to-face (sometimes called ‘in person’ tuition) or online.
+Online tuition is an increasingly popular option for tutoring children and adult students.
+
 ## What is Private Tutoring Application?
 Private Tutoring Application is the web aplication that allows anyone to find suitable lessons and persons for learning.
 
 ### References
 
 [1] Classgap, https://www.classgap.com/en
+[2] Success Makers, https://www.successmakers.org.uk/
