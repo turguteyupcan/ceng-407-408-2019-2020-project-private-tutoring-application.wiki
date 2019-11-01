@@ -30,8 +30,21 @@ Schools in the state education system also use the services of private tutors. T
 Private tutoring is usually given at the student’s home, the tutor’s home, a private tuition centre or on study centers. Lessons are either face to face (sometimes called 'in person' tuition) or online.
 Online tuition is an increasingly popular option for tutoring children and adult students.
 
-## What is Private Tutoring Application?
-Private Tutoring Application is the web aplication that allows anyone to find suitable lessons and persons for learning.
+## Videoconference 
+
+It is possible that private tutoring can be given by videoconference, not only face to face. When you wanted to take lessons that anyone teaches in your country or for some reasons if you are not avaible to go far away from house, videoconference is a good way to tutor.
+
+## What is Videoconference?
+
+Videoconferencing or videoconferencing is a telecommunications technology that allows simultaneous video and voice conversation with two or more locations.
+
+Face to face is like real conversation. For example, people who cannot attend a meeting can participate with a videoconferencing system. Both sides hear each other visually and audibly. All kinds of videoconferences can be used between students, teachers, soldiers, statesmen, etc. at all meetings.
+
+## Artifical Intelligence
+
+To recommend suitable lessons for users, we need to use artifical intelligence. So, what is it?
+
+Artificial intelligence is the ability of a computer or a computer-controlled robot to perform various activities in the same way as intelligent creatures. The acronym of artificial intelligence is AI, often used in computer science. Artificial intelligence studies generally focus on analyzing human thinking methods and developing similar artificial instructions.
 
 ### References
 
