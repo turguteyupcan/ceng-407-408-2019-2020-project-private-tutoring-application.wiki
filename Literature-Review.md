@@ -62,6 +62,22 @@ For one to one lessons, tutors need to comminicate with each other to deal and f
 
 Chat or online chat is a system of communication with the internet path seeker. Chat types can be found on the forums, on websites such as Facebook and other social networks. There are lots of chat types. Most commonley types are **Instant Messaging, ICQ** and **IRC**.
 
+## Instant Messaging
+
+Instant messaging is a real-time conversation with people that you have added to your list as a member through a computer program. Depending on the program feature, video and voice calls may be possible.
+
+The most popular instant messaging programs are Pidgin, Kopete, ICQ, Yahoo Messenger, MSN Messenger and Google Talk.
+
+In fact, the history of instant messaging goes back to the Internet. Instant messaging was first seen in operating systems such as CTSS and Multics. Nowadays, some instant messaging software has started to offer video conferencing and Voice Over IP.
+
+## ICQ
+
+ICQ is a very popular communication program. You can chat with people you have received in your ICQ list, make one-to-one or multiple chats with the chat option and transfer files. You can even send sms. You can also look at your emails and make friends around the world by making calls. ICQ mean is  pronunciation of "I seek you." sentence.
+
+## IRC
+
+IRC (Internet Relay Chat) is one of the most commonly used protocols in the internet world. The protocol is first introduced in 1988 by Finnish student Jarkko Oikarinen, has become one of the most popular chat networks, especially since the early years of the Internet. Even now, IRC service is provided through many servers in our country and in the world, allowing people of the same opinion to chat and share information with each other.
+
 ### References
 
 [1] Classgap, https://www.classgap.com/en
