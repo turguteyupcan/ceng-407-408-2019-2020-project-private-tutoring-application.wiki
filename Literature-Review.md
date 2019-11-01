@@ -52,7 +52,7 @@ Artificial intelligence is the ability of a computer or a computer-controlled ro
 
 # File Sharing
 
-In our application, when tutor needs to share course notes, we need data sharing.
+In our application, when tutor needs to share course notes, we need file sharing.
 
 File sharing is an application for online distribution or presentation to digital media such as computer programs, multimedia (audio, picture and video), documents or e-books. File sharing can be accomplished in a variety of ways. Storage, data transmission and distribution is achieved through manual sharing using removable media, central servers in computer networks, World Wide Web-based Hyperlink documents and distributed peer-to-peer networking.
 
