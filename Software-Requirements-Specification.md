@@ -6,7 +6,7 @@ This document is a software requirement specification for our private tutoring a
 
 # Key Use Cases
 
-# Register
+## Register
 
 * User presses the "Register" button.
 * Fills 
