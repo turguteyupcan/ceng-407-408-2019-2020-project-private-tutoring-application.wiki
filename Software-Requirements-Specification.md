@@ -14,7 +14,7 @@ This document is a software requirement specification for our private tutoring a
 | Schedule | Table of courses that user have taken. |
 | Chat | A system of communication with the internet path seeker. |
 | Contact | Communicating with student or teacher in order to give or receive specific information about course. |
-| Profile Page | User's own personel page that has specific information about who she or he is. |
+| Profile Page | User's own personel page that has specific information about who s/he is. |
 | Notification | When |
 | Comment | Commentary of students that took courses from related teacher. |
 | CV |  |
