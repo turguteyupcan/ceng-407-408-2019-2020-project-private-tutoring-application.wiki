@@ -52,3 +52,15 @@ This document is a software requirement specification for our private tutoring a
 ![Contact](https://user-images.githubusercontent.com/48491124/69291813-5b126480-0c15-11ea-88bb-ca2959b9badd.jpeg)
 
 **Contact:** To meet and deal, teacher and student contact via chatting.
+
+## Use Case Diagram
+
+![Basic Use Case Diagram](https://user-images.githubusercontent.com/48491124/69375981-84d19700-0cba-11ea-9dfb-faf1a3906206.jpeg)
+
+## Architecture
+
+**Database:** SQL Server
+
+**Back-End:** C#, .NET Framework
+
+**Front-End:**  Javascript, CSS 3, HTML
