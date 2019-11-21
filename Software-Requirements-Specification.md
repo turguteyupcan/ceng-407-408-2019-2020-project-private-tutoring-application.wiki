@@ -39,7 +39,7 @@ This document is a software requirement specification for our private tutoring a
 
 ![Send Request](https://user-images.githubusercontent.com/48491124/69291810-5a79ce00-0c15-11ea-8b56-ce6799c01385.jpeg)
 
-**Send Request:** To take avaible course, student sends a request to the teacher. If teacher accepts, 
+**Send Request:** To take avaible course, student sends a request to the teacher. If teacher accepts, student takes the course. Else, student can't take that course.
 
 ![Add Course](https://user-images.githubusercontent.com/48491124/69291811-5a79ce00-0c15-11ea-98d9-0d21efbfd97d.jpeg)
 
@@ -47,8 +47,8 @@ This document is a software requirement specification for our private tutoring a
 
 ![Confirm](https://user-images.githubusercontent.com/48491124/69291812-5b126480-0c15-11ea-9a26-f36c38cb423c.jpeg)
 
-**Confirm:** If there is a request about class that teacher gives, teacher confirms it to give a lecture. 
+**Confirm:** If there is a request about class, teacher confirms it to give a lecture.
 
 ![Contact](https://user-images.githubusercontent.com/48491124/69291813-5b126480-0c15-11ea-88bb-ca2959b9badd.jpeg)
 
-**Contact:** To meet and deal, teacher and student contacts via chatting.
+**Contact:** To meet and deal, teacher and student contact via chatting.
