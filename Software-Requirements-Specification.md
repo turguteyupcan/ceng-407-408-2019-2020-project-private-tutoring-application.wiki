@@ -23,7 +23,7 @@ This document is a software requirement specification for our private tutoring a
 
 ![Login](https://user-images.githubusercontent.com/48491124/69289478-b93b4980-0c0d-11ea-923a-ec5b5b3a5f95.jpeg)
 
-**Log In:** User fills necessary information ehich are user name and password and enters the system.
+**Log In:** User fills necessary information which are user name and password and enters the system.
 
 ![Register](https://user-images.githubusercontent.com/48491124/69289630-323aa100-0c0e-11ea-9d8a-731b29925ef9.jpeg)
 
@@ -35,9 +35,20 @@ This document is a software requirement specification for our private tutoring a
 
 ![Edit](https://user-images.githubusercontent.com/48491124/69291807-5a79ce00-0c15-11ea-95f8-90b343087f74.jpeg)
 
-**Edit:** User can manage the schedule. If
+**Edit:** User can manage the schedule. If there is a necessary situation, classes can be edited as cancelled, postponed, changed, etc.
 
 ![Send Request](https://user-images.githubusercontent.com/48491124/69291810-5a79ce00-0c15-11ea-8b56-ce6799c01385.jpeg)
+
+**Send Request:** To take avaible course, student sends a request to the teacher. If teacher accepts, 
+
 ![Add Course](https://user-images.githubusercontent.com/48491124/69291811-5a79ce00-0c15-11ea-98d9-0d21efbfd97d.jpeg)
+
+**Add Course:** If student can't find the course that s/he want to learn, a new course could be added.
+
 ![Confirm](https://user-images.githubusercontent.com/48491124/69291812-5b126480-0c15-11ea-9a26-f36c38cb423c.jpeg)
+
+**Confirm:** If there is a request about class that teacher gives, teacher confirms it to give a lecture. 
+
 ![Contact](https://user-images.githubusercontent.com/48491124/69291813-5b126480-0c15-11ea-88bb-ca2959b9badd.jpeg)
+
+**Contact:** To meet and deal, teacher and student contacts via chatting.
