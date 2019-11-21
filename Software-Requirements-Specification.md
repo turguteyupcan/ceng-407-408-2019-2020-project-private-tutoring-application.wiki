@@ -16,7 +16,7 @@ This document is a software requirement specification for our private tutoring a
 | Contact | Communicating with student or teacher in order to give or receive specific information about course. |
 | Profile Page | User's own personel page that has specific information about who she or he is. |
 | Notification | When |
-| Comment | Table of courses that user have taken. |
+| Comment | Commentary of students that took courses from related teacher. |
 | CV |  |
 
 ### Product Functions
@@ -29,12 +29,14 @@ This document is a software requirement specification for our private tutoring a
 
 **Register:** User becomes a member to log into the system.
 
+![Search](https://user-images.githubusercontent.com/48491124/69291808-5a79ce00-0c15-11ea-85e9-1274d01357a4.jpeg)
+
 **Search:** User searches the course or teacher name to find avaible courses easily.
 
-**Edit:** User can manage the schedule
-
 ![Edit](https://user-images.githubusercontent.com/48491124/69291807-5a79ce00-0c15-11ea-95f8-90b343087f74.jpeg)
-![Search](https://user-images.githubusercontent.com/48491124/69291808-5a79ce00-0c15-11ea-85e9-1274d01357a4.jpeg)
+
+**Edit:** User can manage the schedule. If
+
 ![Send Request](https://user-images.githubusercontent.com/48491124/69291810-5a79ce00-0c15-11ea-8b56-ce6799c01385.jpeg)
 ![Add Course](https://user-images.githubusercontent.com/48491124/69291811-5a79ce00-0c15-11ea-98d9-0d21efbfd97d.jpeg)
 ![Confirm](https://user-images.githubusercontent.com/48491124/69291812-5b126480-0c15-11ea-9a26-f36c38cb423c.jpeg)
