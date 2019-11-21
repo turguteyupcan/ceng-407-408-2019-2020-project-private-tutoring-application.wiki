@@ -4,6 +4,25 @@
 
 This document is a software requirement specification for our private tutoring application project which is based on web. Main purpose of this document is to give detailed information about the functionalities, constraints and software requirements of the project. The purpose of this document is describing our private tutoring application. The main purpose of the project is to develop a high-quality application with education theme, which available on all platforms that supports web. There are two types of users, student and teacher. The first type of user (student) can register and take classes that have been on database. The second type of user (teacher) can create classes. Also, every user can register as both kind of user types.
 
+## Vision Statement
+
+Our aim in this project is to create a platform that will bring students and tutors together. Students who want to take private lessons and teachers who want to give private lessons can register to the system.
+
+Students can choose courses from the appropriate parts of the instructor's course schedules and send course requests.
+
+Students will be able to pre-select price and location information from the search criteria section. As the system matches students 'and teachers' basic criteria, these issues will easily be overcome.
+Feature List:
+The main feature of the project is that it brings together teachers who want to give private lessons and students who want to take private lessons. Algorithms:
+1. Adding courses.
+2. Search for private courses according to criteria.
+3. Creating a course schedule.
+
+* Registered teachers can create new courses.
+* Students can choose the appropriate courses according to their schedule.
+* Teachers may postpone their private lessons.
+* Upcoming tutoring and canceled tutoring will be notified to the user screen.
+* Teachers and students can see each other's profile information and communicate.
+
 ## Glossary
 
 | Term | Definition |
