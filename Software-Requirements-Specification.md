@@ -8,9 +8,15 @@ This document is a software requirement specification for our private tutoring a
 | --- | --- |
 | User | Person that registers and uses the web application. |
 | Registeration | The process to start a membership in web application. |
+| Login | Entering the system via user name and password. |
 | Schedule | Table of courses that user have taken. |
-| Schedule | Table of courses that user have taken. |
-| Schedule | Table of courses that user have taken. |
+| Chat | A system of communication with the internet path seeker. |
+| Contact | Communicating with student or teacher in order to give or receive specific information about course. |
+| Profile Page | User's own personel page that has specific information about who she or he is. |
+| Notification | When |
+| Comment | Table of courses that user have taken. |
+| CV |  |
+
 ### Product Functions
 
 ![Login](https://user-images.githubusercontent.com/48491124/69289478-b93b4980-0c0d-11ea-923a-ec5b5b3a5f95.jpeg)
@@ -24,3 +30,10 @@ This document is a software requirement specification for our private tutoring a
 **Search:** User searches the course or teacher name to find avaible courses easily.
 
 **Edit:** User can manage the schedule
+
+![Edit](https://user-images.githubusercontent.com/48491124/69291807-5a79ce00-0c15-11ea-95f8-90b343087f74.jpeg)
+![Search](https://user-images.githubusercontent.com/48491124/69291808-5a79ce00-0c15-11ea-85e9-1274d01357a4.jpeg)
+![Send Request](https://user-images.githubusercontent.com/48491124/69291810-5a79ce00-0c15-11ea-8b56-ce6799c01385.jpeg)
+![Add Course](https://user-images.githubusercontent.com/48491124/69291811-5a79ce00-0c15-11ea-98d9-0d21efbfd97d.jpeg)
+![Confirm](https://user-images.githubusercontent.com/48491124/69291812-5b126480-0c15-11ea-9a26-f36c38cb423c.jpeg)
+![Contact](https://user-images.githubusercontent.com/48491124/69291813-5b126480-0c15-11ea-88bb-ca2959b9badd.jpeg)
