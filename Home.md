@@ -11,6 +11,20 @@ Our project target is to provide an application for people who want to tutor eas
 * communicate with other users that created demands
 with this application.
 
+Vision Statement:
+Our aim in this project is to create a platform that will bring students and tutors together. Students who want to take private lessons and teachers who want to give private lessons can register to the system.Students can choose courses from the appropriate parts of the instructor's course schedules and send course requests.Students will be able to pre-select price and location information from the search criteria section. As the system matches students and teachers basic criteria, these issues will easily be overcome.
+
+Feature List:
+* The main feature of the project is that it brings together teachers who want to give private lessons and students who want to take private lessons. Algorithms:
+1) Adding courses.
+2) Search for private courses according to criteria.
+3) Creating a course schedule.
+* Registered teachers can create new courses.
+* Students can choose the appropriate courses according to their schedule.
+* Teachers may postpone their private lessons.
+* Upcoming tutoring and canceled tutoring will be notified to the user screen.
+* Teachers and students can see each other's profile information and communicate.
+
 
 # Team Members
 
