@@ -15,9 +15,9 @@ This document is a software requirement specification for our private tutoring a
 | Chat | A system of communication with the internet path seeker. |
 | Contact | Communicating with student or teacher in order to give or receive specific information about course. |
 | Profile Page | User's own personel page that has specific information about who s/he is. |
-| Notification | When |
-| Comment | Commentary of students that took courses from related teacher. |
-| CV |  |
+| Notification | The action of notifying when there is a progress about accepted or refused request, feedback, message etc.|
+| Comment | Commentary of students that took courses about related teacher. |
+| CV | It is a document in which it describes person's work experiences, responsibilities, achievements, competencies and skills. |
 
 ### Product Functions
 
