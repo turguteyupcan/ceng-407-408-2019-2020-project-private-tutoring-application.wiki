@@ -72,7 +72,9 @@ There are no external hardware interface requirements.
 
 There are no external communication interface requirements.
 
-### 2.2 Product Functions
+## 3.2 Functional Requirements
+
+### 3.2.1 Product Functions
 
 ![Login](https://user-images.githubusercontent.com/48491124/69289478-b93b4980-0c0d-11ea-923a-ec5b5b3a5f95.jpeg)
 
@@ -106,7 +108,7 @@ There are no external communication interface requirements.
 
 **Contact:** To meet and deal, teacher and student contact via chatting.
 
-## 2.3 Use Case Diagram
+## 3.2.2 Use Case Diagram
 
 ![Basic Use Case Diagram](https://user-images.githubusercontent.com/48491124/69375981-84d19700-0cba-11ea-9dfb-faf1a3906206.jpeg)
 
