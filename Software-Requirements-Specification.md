@@ -38,7 +38,12 @@ The main feature of the project is that it brings together teachers who want to 
 | Comment | Commentary of students that took courses about related teacher. |
 | CV | It is a document in which it describes person's work experiences, responsibilities, achievements, competencies and skills. |
 # 2. Overall Description
-# Development Methodology
+
+### 2.1 Product Perspective
+
+Private Tutoring Application is a platform that aims to unite people who want to take and give private lessons. Users who want to take courses can access the instructors by selecting the features they want, and users who want to teach can easily communicate to provide services.
+
+### 2.2 Development Methodology
 ![](https://images.app.goo.gl/jx4UoxGCiZT5LfuC6)   
 We will benefit from the agile software development process in our project. To give some information about the agile software process;
 Agile methodology is a special approach to project management used in software development. This method helps teams respond to the foresight of the software development process. With incremental, iterative business sequences known as Sprint.
@@ -48,9 +53,6 @@ Sprint is the time allocated for a phase at the end of a project. When the sprin
 Benefits of using the agile method:
 The agile method derives from the experience of leading software experts in real life projects. This has removed the challenges of traditional development and links at the borders. Then the agile method was considered a better solution than the project developer in the industry. Immediately its immediate software developer used a form of agile method. This method provides a light framework for auxiliary teams. Helps them work and focus on fast delivery. This focus provides assistance to skilled organizations in reducing overall risks associated with software development.
 
-### 2.1 Product Perspective
-
-Private Tutoring Application is a platform that aims to unite people who want to take and give private lessons. Users who want to take courses can access the instructors by selecting the features they want, and users who want to teach can easily communicate to provide services.
 
 # 3. REQUIREMENTS SPECIFICATION 
 
