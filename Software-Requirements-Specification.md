@@ -1,8 +1,36 @@
+## Table of Contents  
+#### [1. INTRODUCTION](#intro)  
+* [1.1 Purpose](#purpose) 
+* [1.2 Vision Statement](#visionstatement)  
+* [1.3 Glossary](#glossary)
+ 
+#### [2. OVERALL DESCRIPTION](#overalldesc)  
+* [2.1 Product Perspective](#productperspective) 
+* [2.2 Development Methodology](#developmentmethodology)  
+
+#### [3. REQUIREMENTS SPECIFICATION](#reqspe) 
+* [3.1 External Interface Requirements](#exintreq) 
+* [3.1.1 User Interfaces](#userinterfaces) 
+* [3.1.2 Hardware Interfaces](#hardwareinterfaces) 
+* [3.1.3 Software Interfaces](#softwareinterfaces)
+* [3.1.4 Communication Interfaces](#communicationinterfaces) 
+* [3.2 Functional Requirements](#funcreq)
+* [3.2.1 Product Functions](#productfunctions)
+* [3.2.2 Use Case Diagram](#usecasedia)
+
+#### [4. ARCHITECTURE](#arc) 
+
+<a name="intro"/>
+
 # 1. INTRODUCTION
+
+<a name="purpose"/>
 
 ## 1.1 Purpose
 
 This document is a software requirement specification for our private tutoring application project which is based on web. Main purpose of this document is to give detailed information about the functionalities, constraints and software requirements of the project. The purpose of this document is describing our private tutoring application. The main purpose of the project is to develop a high-quality application with education theme, which available on all platforms that supports web. There are two types of users, student and teacher. The first type of user (student) can register and take classes that have been on database. The second type of user (teacher) can create classes. Also, every user can register as both kind of user types.
+
+<a name="visionstatement"/>
 
 ## 1.2 Vision Statement
 
@@ -23,6 +51,8 @@ The main feature of the project is that it brings together teachers who want to 
 * Upcoming tutoring and canceled tutoring will be notified to the user screen.
 * Teachers and students can see each other's profile information and communicate.
 
+<a name="glossary"/>
+
 ## 1.3 Glossary
 
 | Term | Definition |
@@ -37,11 +67,18 @@ The main feature of the project is that it brings together teachers who want to 
 | Notification | The action of notifying when there is a progress about accepted or refused request, feedback, message etc.|
 | Comment | Commentary of students that took courses about related teacher. |
 | CV | It is a document in which it describes person's work experiences, responsibilities, achievements, competencies and skills. |
+
+<a name="overalldesc"/>
+
 # 2. OVERALL DESCRIPTION 
+
+<a name="productperspective"/>
 
 ### 2.1 Product Perspective
 
 Private Tutoring Application is a platform that aims to unite people who want to take and give private lessons. Users who want to take courses can access the instructors by selecting the features they want, and users who want to teach can easily communicate to provide services.
+
+<a name="developmentmethodology"/>
 
 ### 2.2 Development Methodology
 ![](https://images.app.goo.gl/jx4UoxGCiZT5LfuC6)   
@@ -54,30 +91,44 @@ Benefits of using the agile method:
 The agile method derives from the experience of leading software experts in real life projects. This has removed the challenges of traditional development and links at the borders. Then the agile method was considered a better solution than the project developer in the industry. Immediately its immediate software developer used a form of agile method. This method provides a light framework for auxiliary teams. Helps them work and focus on fast delivery. This focus provides assistance to skilled organizations in reducing overall risks associated with software development.
 
 ![](https://github.com/turguteyupcan/ceng-407-408-2019-2020-project-private-tutoring-application/blob/master/hande.jpg)
+
+<a name="reqspe"/>
+
 # 3. REQUIREMENTS SPECIFICATION 
+
+<a name="exintreq"/>
 
 ## 3.1 External Interface Requirements
 
+<a name="userinterfaces"/>
 
 ### 3.1.1 User Interfaces
 
 This app has been developed for anyone who wants to use it. Users can access the site via the web. The home page consists of login and register section and site information. After login, profile pages are accessed. The profile page has been created specifically for users taking courses or giving lectures. This page consists of searching, updating profile, notification and calendar.
 
+<a name="hardwareinterfaces"/>
+
 ### 3.1.2 Hardware Interfaces
 
 There are no external hardware interface requirements.
 
+<a name="softwareinterfaces"/>
 
 ### 3.1.3 Software Interfaces
 
 Our application is a web-based software, so the application requires an internet browser.
 
+<a name="communicationinterfaces"/>
 
 ### 3.1.4 Communication Interfaces
 
 There are no external communication interface requirements.
 
+<a name="funcreq"/>
+
 ## 3.2 Functional Requirements
+
+<a name="productfunctions"/>
 
 ### 3.2.1 Product Functions
 
@@ -113,11 +164,15 @@ There are no external communication interface requirements.
 
 **Contact:** To meet and deal, teacher and student contact via chatting.
 
+<a name="usecasedia"/>
+
 ## 3.2.2 Use Case Diagram
 
 ![Basic Use Case Diagram](https://user-images.githubusercontent.com/48491124/69375981-84d19700-0cba-11ea-9dfb-faf1a3906206.jpeg)
 
-## Architecture
+<a name="arc"/>
+
+## 4. ARCHITECTURE
 
 **Database:** SQL Server
 
