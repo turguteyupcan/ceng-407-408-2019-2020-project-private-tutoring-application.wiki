@@ -38,7 +38,12 @@ The main feature of the project is that it brings together teachers who want to 
 | Comment | Commentary of students that took courses about related teacher. |
 | CV | It is a document in which it describes person's work experiences, responsibilities, achievements, competencies and skills. |
 # 2. Overall Description
-### 2.1 Product Functions
+
+### 2.1 Product Perspective
+
+Private Tutoring Application is a platform that aims to unite people who want to take and give private lessons. Users who want to take courses can access the instructors by selecting the features they want, and users who want to teach can easily communicate to provide services.
+
+### 2.2 Product Functions
 
 ![Login](https://user-images.githubusercontent.com/48491124/69289478-b93b4980-0c0d-11ea-923a-ec5b5b3a5f95.jpeg)
 
@@ -72,7 +77,7 @@ The main feature of the project is that it brings together teachers who want to 
 
 **Contact:** To meet and deal, teacher and student contact via chatting.
 
-## 2.2 Use Case Diagram
+## 2.3 Use Case Diagram
 
 ![Basic Use Case Diagram](https://user-images.githubusercontent.com/48491124/69375981-84d19700-0cba-11ea-9dfb-faf1a3906206.jpeg)
 
