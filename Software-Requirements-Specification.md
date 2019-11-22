@@ -43,6 +43,18 @@ The main feature of the project is that it brings together teachers who want to 
 
 Private Tutoring Application is a platform that aims to unite people who want to take and give private lessons. Users who want to take courses can access the instructors by selecting the features they want, and users who want to teach can easily communicate to provide services.
 
+### 2.1.1 System Interfaces
+
+### 2.1.2 User Interfaces
+
+This app has been developed for anyone who wants to use it. Users can access the site via the web. The home page consists of login and register section and site information. After login, profile pages are accessed. The profile page has been created specifically for users taking courses or giving lectures. This page consists of searching, updating profile, notification and calendar.
+
+### 2.1.3 Hardware Interfaces
+
+
+### 2.1.4 Software Interfaces
+### 2.1.5 Communication Interfaces
+
 ### 2.2 Product Functions
 
 ![Login](https://user-images.githubusercontent.com/48491124/69289478-b93b4980-0c0d-11ea-923a-ec5b5b3a5f95.jpeg)
