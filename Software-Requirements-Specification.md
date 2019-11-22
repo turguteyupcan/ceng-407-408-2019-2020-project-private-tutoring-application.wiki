@@ -1,10 +1,10 @@
-# Introduction
+# 1. Introduction
 
-## Purpose
+## 1.1 Purpose
 
 This document is a software requirement specification for our private tutoring application project which is based on web. Main purpose of this document is to give detailed information about the functionalities, constraints and software requirements of the project. The purpose of this document is describing our private tutoring application. The main purpose of the project is to develop a high-quality application with education theme, which available on all platforms that supports web. There are two types of users, student and teacher. The first type of user (student) can register and take classes that have been on database. The second type of user (teacher) can create classes. Also, every user can register as both kind of user types.
 
-## Vision Statement
+## 1.2 Vision Statement
 
 Our aim in this project is to create a platform that will bring students and tutors together. Students who want to take private lessons and teachers who want to give private lessons can register to the system.
 
@@ -23,7 +23,7 @@ The main feature of the project is that it brings together teachers who want to 
 * Upcoming tutoring and canceled tutoring will be notified to the user screen.
 * Teachers and students can see each other's profile information and communicate.
 
-## Glossary
+## 1.3 Glossary
 
 | Term | Definition |
 | --- | --- |
@@ -37,8 +37,8 @@ The main feature of the project is that it brings together teachers who want to 
 | Notification | The action of notifying when there is a progress about accepted or refused request, feedback, message etc.|
 | Comment | Commentary of students that took courses about related teacher. |
 | CV | It is a document in which it describes person's work experiences, responsibilities, achievements, competencies and skills. |
-
-### Product Functions
+# 2. Overall Description
+### 2.1 Product Functions
 
 ![Login](https://user-images.githubusercontent.com/48491124/69289478-b93b4980-0c0d-11ea-923a-ec5b5b3a5f95.jpeg)
 
@@ -72,7 +72,7 @@ The main feature of the project is that it brings together teachers who want to 
 
 **Contact:** To meet and deal, teacher and student contact via chatting.
 
-## Use Case Diagram
+## 2.2 Use Case Diagram
 
 ![Basic Use Case Diagram](https://user-images.githubusercontent.com/48491124/69375981-84d19700-0cba-11ea-9dfb-faf1a3906206.jpeg)
 
