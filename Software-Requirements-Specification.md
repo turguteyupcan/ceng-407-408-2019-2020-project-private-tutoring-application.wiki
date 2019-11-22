@@ -38,7 +38,8 @@ The main feature of the project is that it brings together teachers who want to 
 | Comment | Commentary of students that took courses about related teacher. |
 | CV | It is a document in which it describes person's work experiences, responsibilities, achievements, competencies and skills. |
 # 2. Overall Description
-# Development Methodology   
+# Development Methodology
+![](https://images.app.goo.gl/jx4UoxGCiZT5LfuC6)   
 We will benefit from the agile software development process in our project. To give some information about the agile software process;
 Agile methodology is a special approach to project management used in software development. This method helps teams respond to the foresight of the software development process. With incremental, iterative business sequences known as Sprint.
 
