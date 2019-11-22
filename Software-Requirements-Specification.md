@@ -51,17 +51,26 @@ The agile method derives from the experience of leading software experts in real
 
 Private Tutoring Application is a platform that aims to unite people who want to take and give private lessons. Users who want to take courses can access the instructors by selecting the features they want, and users who want to teach can easily communicate to provide services.
 
-### 2.1.1 System Interfaces
+# 3. REQUIREMENTS SPECIFICATION 
 
-### 2.1.2 User Interfaces
+## 3.1 External Interface Requirements
+
+
+### 3.1.1 User Interfaces
 
 This app has been developed for anyone who wants to use it. Users can access the site via the web. The home page consists of login and register section and site information. After login, profile pages are accessed. The profile page has been created specifically for users taking courses or giving lectures. This page consists of searching, updating profile, notification and calendar.
 
-### 2.1.3 Hardware Interfaces
+### 3.1.2 Hardware Interfaces
+
+There are no external hardware interface requirements.
 
 
-### 2.1.4 Software Interfaces
-### 2.1.5 Communication Interfaces
+### 3.1.3 Software Interfaces
+
+
+### 3.1.4 Communication Interfaces
+
+There are no external communication interface requirements.
 
 ### 2.2 Product Functions
 
