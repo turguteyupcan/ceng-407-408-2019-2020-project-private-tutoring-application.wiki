@@ -53,7 +53,7 @@ Sprint is the time allocated for a phase at the end of a project. When the sprin
 Benefits of using the agile method:
 The agile method derives from the experience of leading software experts in real life projects. This has removed the challenges of traditional development and links at the borders. Then the agile method was considered a better solution than the project developer in the industry. Immediately its immediate software developer used a form of agile method. This method provides a light framework for auxiliary teams. Helps them work and focus on fast delivery. This focus provides assistance to skilled organizations in reducing overall risks associated with software development.
 
-
+![](https://github.com/turguteyupcan/ceng-407-408-2019-2020-project-private-tutoring-application/blob/master/hande.jpg)
 # 3. REQUIREMENTS SPECIFICATION 
 
 ## 3.1 External Interface Requirements
