@@ -70,6 +70,8 @@ There are no external hardware interface requirements.
 
 ### 3.1.3 Software Interfaces
 
+Our application is a web-based software, so the application requires an internet browser.
+
 
 ### 3.1.4 Communication Interfaces
 
