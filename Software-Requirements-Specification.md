@@ -1,4 +1,4 @@
-# 1. Introduction
+# 1. INTRODUCTION
 
 ## 1.1 Purpose
 
@@ -37,7 +37,7 @@ The main feature of the project is that it brings together teachers who want to 
 | Notification | The action of notifying when there is a progress about accepted or refused request, feedback, message etc.|
 | Comment | Commentary of students that took courses about related teacher. |
 | CV | It is a document in which it describes person's work experiences, responsibilities, achievements, competencies and skills. |
-# 2. Overall Description
+# 2. OVERALL DESCRIPTION 
 
 ### 2.1 Product Perspective
 
