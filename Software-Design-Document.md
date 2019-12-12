@@ -9,3 +9,7 @@
 | MVC | It is an architectural pattern that is used in software engineering. |
 | SDD (Software Design Document) | Description that is written for the software product. |
 | UML Diagram | It is a collection of methods that determine and explain how software system is modeled. |
+
+## UML Class Diagram
+
+![UML_2](https://user-images.githubusercontent.com/48491124/70753693-67866a80-1d46-11ea-87db-1def3bda09c4.png)
