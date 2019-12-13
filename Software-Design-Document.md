@@ -24,9 +24,9 @@
 | userType | int |
 | userName | nvarchar(30) |
 | userSurname | nvarchar(30) |
-| userAge | int |
+| userAge | tinyInt |
 | userNick | nvarchar(30) |
-| userPassword | char(60) |
+| userPassword | string |
 | userPhone | int |
 | educationStatus | string |
 | email | string |
@@ -40,14 +40,14 @@
 | studentId **(PK)** | int |
 | studentName | nvarchar(30) |
 | studentSurname | nvarchar(30) |
-| studentAge | int |
+| studentAge | tinyInt |
 | studentNick | nvarchar(30) |
-| studentPassword | char(60) |
+| studentPassword | string |
 | studentPhone | int |
 | educationStatus | string |
 | email | string |
-| registerDate | Date |
-| studentScheduleId | int |
+| registerDate | date |
+| studentScheduleId **(FK)** | int |
 
 ### Tutor Table
 
@@ -56,15 +56,15 @@
 | tutorId **(PK)** | int |
 | tutorName | nvarchar(30) |
 | tutorSurname | nvarchar(30) |
-| tutorAge | int |
+| tutorAge | tinyInt |
 | tutorNick | nvarchar(30) |
-| tutorPassword | char(60) |
+| tutorPassword | string |
 | tutorPhone | int |
 | graduaitonStatus | string |
 | email | string |
-| cV | string |
+| CV | string |
 | registerDate | Date |
-| tutorScheduleId | int |
+| tutorScheduleId **(FK)** | int |
 
 ### Admin Table
 
@@ -73,9 +73,9 @@
 | adminId **(PK)** | int |
 | adminName | nvarchar(30) |
 | adminSurname | nvarchar(30) |
-| adminAge | int |
+| adminAge | tinyInt |
 | adminNick | nvarchar(30) |
-| adminPassword | char(60) |
+| adminPassword | string |
 | userPhone | int |
 | email | string |
 
@@ -117,10 +117,7 @@
 | studentID **(FK)** | int |
 | rate | tinyInt |
 | comment | string |
-| week | tinyInt |
-| year | int |
-| note | nvarchar(255) |
-| status | tinyInt |
+| isHide | bool |
 
 ## Nodification Table
 
@@ -134,4 +131,4 @@
 
 ## UML Database Diagram
 
-![UML Database Diagram](https://user-images.githubusercontent.com/48491124/70829555-12f2f600-1dff-11ea-99cb-0bdd9e8ec9f1.png)
+![UML Database Diagram 2](https://user-images.githubusercontent.com/48491124/70830600-9f061d00-1e01-11ea-84ea-9a97dacb7624.png)
