@@ -131,3 +131,7 @@
 | studentID **(FK)** | int |
 | lessonID **(FK)** | int |
 | type | tinyInt |
+
+## UML Database Diagram
+
+![UML Database Diagram](https://user-images.githubusercontent.com/48491124/70829555-12f2f600-1dff-11ea-99cb-0bdd9e8ec9f1.png)
