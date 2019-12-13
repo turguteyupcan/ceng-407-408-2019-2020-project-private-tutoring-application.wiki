@@ -12,4 +12,122 @@
 
 ## UML Class Diagram
 
-![UML_2](https://user-images.githubusercontent.com/48491124/70753693-67866a80-1d46-11ea-87db-1def3bda09c4.png)
+![UML Class Diagram 3](https://user-images.githubusercontent.com/48491124/70816943-91409f80-1de1-11ea-9e37-6bee631146f8.png)
+
+## Tables
+
+### User Table
+
+| Attribute Name | Attribute Type |
+| --- | --- |
+| userId **(PK)** | int |
+| userType | int |
+| userName | nvarchar(30) |
+| userSurname | nvarchar(30) |
+| userAge | int |
+| userNick | nvarchar(30) |
+| userPassword | char(60) |
+| userPhone | int |
+| educationStatus | string |
+| email | string |
+| loginStatus | bool |
+| ipAdress | string |
+
+### Student Table
+
+| Attribute Name | Attribute Type |
+| --- | --- |
+| studentId **(PK)** | int |
+| studentName | nvarchar(30) |
+| studentSurname | nvarchar(30) |
+| studentAge | int |
+| studentNick | nvarchar(30) |
+| studentPassword | char(60) |
+| studentPhone | int |
+| educationStatus | string |
+| email | string |
+| registerDate | Date |
+| studentScheduleId | int |
+
+### Tutor Table
+
+| Attribute Name | Attribute Type |
+| --- | --- |
+| tutorId **(PK)** | int |
+| tutorName | nvarchar(30) |
+| tutorSurname | nvarchar(30) |
+| tutorAge | int |
+| tutorNick | nvarchar(30) |
+| tutorPassword | char(60) |
+| tutorPhone | int |
+| graduaitonStatus | string |
+| email | string |
+| cV | string |
+| registerDate | Date |
+| tutorScheduleId | int |
+
+### Admin Table
+
+| Attribute Name | Attribute Type |
+| --- | --- |
+| adminId **(PK)** | int |
+| adminName | nvarchar(30) |
+| adminSurname | nvarchar(30) |
+| adminAge | int |
+| adminNick | nvarchar(30) |
+| adminPassword | char(60) |
+| userPhone | int |
+| email | string |
+
+### Lesson Table
+
+| Attribute Name | Attribute Type |
+| --- | --- |
+| lessonId **(PK)** | int |
+| tutorId **(FK)** | int |
+| lessonName | string |
+| lessonCategory | string |
+| lessonLevel | string |
+| lessonDefinition | string |
+| priceMin | double |
+| priceMax | double |
+| adress | string |
+
+### Schedule Table
+
+| Attribute Name | Attribute Type |
+| --- | --- |
+| scheduleID **(PK)** | int |
+| tutorID **(FK)** | int |
+| studentID **(FK)** | int |
+| lessonID **(FK)** | int |
+| hour | int |
+| day | tinyInt |
+| week | tinyInt |
+| year | int |
+| note | nvarchar(255) |
+| status | tinyInt |
+
+### Comment Table
+
+| Attribute Name | Attribute Type |
+| --- | --- |
+| commentID **(PK)** | int |
+| tutorID **(FK)** | int |
+| studentID **(FK)** | int |
+| rate | tinyInt |
+| comment | string |
+| week | tinyInt |
+| year | int |
+| note | nvarchar(255) |
+| status | tinyInt |
+
+## Nodification Table
+
+| Attribute Name | Attribute Type |
+| --- | --- |
+| nodifID **(PK)** | int |
+| tutorID **(FK)** | int |
+| studentID **(FK)** | int |
+| lessonID **(FK)** | int |
+| type | tinyInt |
