@@ -1,3 +1,22 @@
+# Project Information
+
+## Project Title
+Private Tutoring Application
+
+## Team Members
+* Hande Aydın (c1511410@studentcankaya.edu.tr)
+* Eyüp Can Tuğrut (c1411062@student.cankaya.edu.tr)
+* Damla Yıldırım (c1411068@student.cankaya.edu.tr)
+* Serhat Cenkayoğlu (c1511301@student.cankaya.edu.tr)
+
+## Advisors
+
+* **Advisor:** Roya Choupani
+* **Co-Advisor:** Faris Serdar Taşel
+
+## Course and Semester
+Ceng 407 & Fall Semester 2019-2020 
+
 # Table of Contents
 
 #### [1. INTRODUCTION](#intro)  
@@ -21,14 +40,12 @@
 * [3.1.1. User](#user)
 * [3.1.2. Teacher](#teacher)
 * [3.1.3. Student](#student)
+* [3.1.4. UML Class Diagram](#uml)
 
 #### [4. DATABASE DESIGN](#databasedes)
 
-* [4.1. Exam Database](#exdata)
-* [4.1.1. Tables](#tables)
+* [4.1. Tables](#tables)
 * [4.2. Database Diagram](#databasedia)
-* [4.3. Activity Diagram](#activi)
-* [4.4. UML Class Diagram](#uml)
 
 #### [5. INTERFACE DESIGN](#interface)
 #### [6. REFERENCES](#ref)
@@ -174,7 +191,7 @@ Flow of events:
 
 <a name="student"/>
 
-### 3.1.2. Student
+### 3.1.3. Student
 Name: Request to Take Courses ()
 Pre-condition: Login to the system and make the necessary choices related to the course.
 Post-condition: The student requests for a course.
@@ -186,17 +203,19 @@ Events Flow:
 3) According to the profile page of the teacher, according to the courses given in the course schedule of the teacher, he / she sends a request according to his wish.
 4) According to the request, the course can take or not.
 
+<a name="uml"/>
+
+## 3.2. UML Class Diagram
+
+![UML Class Diagram 3](https://user-images.githubusercontent.com/48491124/70816943-91409f80-1de1-11ea-9e37-6bee631146f8.png)
+
 <a name="databasedes"/>
 
 # 4. DATABASE DESIGN
 
-<a name="exdata"/>
-
-## 4.1. Exam Database
-
 <a name="tables"/>
 
-### 4.1.1. Tables
+### 4.1. Tables
 
 ### User Table
 
@@ -321,18 +340,6 @@ Events Flow:
 ## 4.2. Database Diagram
 
 ![UML Database Diagram 2](https://user-images.githubusercontent.com/48491124/70830600-9f061d00-1e01-11ea-84ea-9a97dacb7624.png)
-
-<a name="activi"/>
-
-## 4.3. Activity Diagram
-
-<img width="1077" alt="Ekran Resmi 2019-12-13 17 47 19" src="https://user-images.githubusercontent.com/48296116/70831417-957db480-1e03-11ea-8257-940711c1ac09.png">
-
-<a name="uml"/>
-
-## 4.4. UML Class Diagram
-
-![UML Class Diagram 3](https://user-images.githubusercontent.com/48491124/70816943-91409f80-1de1-11ea-9e37-6bee631146f8.png)
 
 <a name="interface"/>
 
