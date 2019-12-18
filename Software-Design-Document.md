@@ -1,20 +1,20 @@
 # Project Information
 
-## Project Title
+### Project Title
 Private Tutoring Application
 
-## Team Members
+### Team Members
 * Hande Aydın (c1511410@studentcankaya.edu.tr)
 * Eyüp Can Tuğrut (c1411062@student.cankaya.edu.tr)
 * Damla Yıldırım (c1411068@student.cankaya.edu.tr)
 * Serhat Cenkayoğlu (c1511301@student.cankaya.edu.tr)
 
-## Advisors
+### Advisors
 
 * **Advisor:** Roya Choupani
 * **Co-Advisor:** Faris Serdar Taşel
 
-## Course and Semester
+### Course and Semester
 Ceng 407 & Fall Semester 2019-2020 
 
 # Table of Contents
