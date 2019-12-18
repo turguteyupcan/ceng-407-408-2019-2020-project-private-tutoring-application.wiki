@@ -29,7 +29,7 @@ Ceng 407 & Fall Semester 2019-2020
 
 #### [2. PLATFORMS TO BE USED](#deployment)
 
-* [2.1. MsSQL](#mssql)
+* [2.1. MSSQL](#mssql)
 * [2.2. ASP.NET](#asp)
 * [2.3. C#](#c)
 * [2.4. HTML CSS JS](#html)
@@ -44,7 +44,7 @@ Ceng 407 & Fall Semester 2019-2020
 
 #### [4. DATABASE DESIGN](#databasedes)
 
-* [4.1. Tables](#tables)
+* [4.1. Database Tables](#tables)
 * [4.2. Database Diagram](#databasedia)
 
 #### [5. INTERFACE DESIGN](#interface)
@@ -104,7 +104,7 @@ We needed such a platform when we wanted to take private lessons from the course
 
 <a name="mssql"/>
 
-## 2.1. MsSQL
+## 2.1. MSSQL
 MSSQL is a suite of database software published by Microsoft and used extensively within our enterprise.
 
 <a name="asp"/>
@@ -215,9 +215,9 @@ Events Flow:
 
 <a name="tables"/>
 
-### 4.1. Tables
+## 4.1. Tables
 
-### User Table
+### 4.1.1. User Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -236,7 +236,7 @@ Events Flow:
 
 <a name="purpose"/>
 
-### Student Table
+### 4.1.2. Student Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -253,7 +253,7 @@ Events Flow:
 | studentScheduleId **(FK)** | int |
 
 
-### Tutor Table
+### 4.1.3. Tutor Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -271,7 +271,7 @@ Events Flow:
 | tutorScheduleId **(FK)** | int |
 
 
-### Admin Table
+### 4.1.4. Admin Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -285,7 +285,7 @@ Events Flow:
 | email | string |
 
 
-### Lesson Table
+### 4.1.5. Lesson Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -299,7 +299,7 @@ Events Flow:
 | priceMax | double |
 | adress | string |
 
-### Schedule Table
+### 4.1.6. Schedule Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -314,7 +314,7 @@ Events Flow:
 | note | nvarchar(255) |
 | status | tinyInt |
 
-### Comment Table
+### 4.1.7. Comment Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -325,7 +325,7 @@ Events Flow:
 | comment | string |
 | isHide | bool |
 
-## Nodification Table
+### 4.1.8. Nodification Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -355,14 +355,20 @@ Events Flow:
 
 # REFERENCES
 
-[1] https://www.atlantic.net/what-is-mssql/
+[1] MSSQL (Atlantic),
+https://www.atlantic.net/what-is-mssql/
 
-[2] https://en.wikipedia.org
+[2] Wikipedia,
+https://en.wikipedia.org
 
-[3] https://www.techopedia.com/definition/26272/c-sharp
+[3] C# (Technopedia),
+https://www.techopedia.com/definition/26272/c-sharp
 
-[4] https://www.w3schools.com/html/default.asp
+[4] HTML (W3Schools),
+https://www.w3schools.com/html/default.asp
 
-[5] https://www.thesitewizard.com/html-tutorial/what-is-html.shtml
+[5] HTML Tutorial (The Site Wizard),
+https://www.thesitewizard.com/html-tutorial/what-is-html.shtml
 
-[6] https://www.techopedia.com/definition/3929/javascript-js
+[6] Javascript (Technopedia),
+https://www.techopedia.com/definition/3929/javascript-js
