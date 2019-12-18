@@ -172,7 +172,11 @@ There are no external communication interface requirements.
 
 <a name="arc"/>
 
-## 4. ARCHITECTURE
+## 3.2.3 Activity Diagram
+
+<img width="1077" alt="Ekran Resmi 2019-12-13 17 47 19" src="https://user-images.githubusercontent.com/48296116/70831417-957db480-1e03-11ea-8257-940711c1ac09.png">
+
+# 4. ARCHITECTURE
 
 **Database:** SQL Server
 
