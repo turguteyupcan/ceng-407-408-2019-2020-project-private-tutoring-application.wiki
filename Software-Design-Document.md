@@ -45,14 +45,14 @@ Ceng 407 & Fall Semester 2019-2020
 #### [4. DATABASE DESIGN](#databasedes)
 
 * [4.1. Database Tables](#tables)
-* [4.1.1. User Table](#usetab)
-* [4.1.2. Student Table](#stutab)
-* [4.1.3. Tutor Table](#tutab)
-* [4.1.4. Admin Table](#adtab)
-* [4.1.5. Lesson Table](#lestab)
-* [4.1.6. Schedule Table](#schtab)
-* [4.1.7. Comment Table](#comtab)
-* [4.1.8. Nodification Table](#nodtab)
+* * [4.1.1. User Table](#usetab)
+* * [4.1.2. Student Table](#stutab)
+* * [4.1.3. Tutor Table](#tutab)
+* * [4.1.4. Admin Table](#adtab)
+* * [4.1.5. Lesson Table](#lestab)
+* * [4.1.6. Schedule Table](#schtab)
+* * [4.1.7. Comment Table](#comtab)
+* * [4.1.8. Nodification Table](#nodtab)
 * [4.2. Database Diagram](#databasedia)
 
 #### [5. INTERFACE DESIGN](#interface)
@@ -375,19 +375,25 @@ Events Flow:
 # REFERENCES
 
 [1] MSSQL (Atlantic),
+
 https://www.atlantic.net/what-is-mssql/
 
 [2] Wikipedia,
+
 https://en.wikipedia.org
 
 [3] C# (Technopedia),
+
 https://www.techopedia.com/definition/26272/c-sharp
 
 [4] HTML (W3Schools),
+
 https://www.w3schools.com/html/default.asp
 
 [5] HTML Tutorial (The Site Wizard),
+
 https://www.thesitewizard.com/html-tutorial/what-is-html.shtml
 
 [6] Javascript (Technopedia),
+
 https://www.techopedia.com/definition/3929/javascript-js
