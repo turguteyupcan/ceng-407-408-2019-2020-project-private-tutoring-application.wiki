@@ -40,7 +40,7 @@ Ceng 407 & Fall Semester 2019-2020
 * [3.1.1. User](#user)
 * [3.1.2. Teacher](#teacher)
 * [3.1.3. Student](#student)
-* [3.1.4. UML Class Diagram](#uml)
+* [3.2. UML Class Diagram](#uml)
 
 #### [4. DATABASE DESIGN](#databasedes)
 
