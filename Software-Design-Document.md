@@ -45,6 +45,14 @@ Ceng 407 & Fall Semester 2019-2020
 #### [4. DATABASE DESIGN](#databasedes)
 
 * [4.1. Database Tables](#tables)
+* [4.1.1. User Table](#usetab)
+* [4.1.2. Student Table](#stutab)
+* [4.1.3. Tutor Table](#tutab)
+* [4.1.4. Admin Table](#adtab)
+* [4.1.5. Lesson Table](#lestab)
+* [4.1.6. Schedule Table](#schtab)
+* [4.1.7. Comment Table](#comtab)
+* [4.1.8. Nodification Table](#nodtab)
 * [4.2. Database Diagram](#databasedia)
 
 #### [5. INTERFACE DESIGN](#interface)
@@ -217,7 +225,9 @@ Events Flow:
 
 ## 4.1. Tables
 
-### 4.1.1. User Table
+<a name="usetab"/>
+
+#### 4.1.1. User Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -234,9 +244,9 @@ Events Flow:
 | loginStatus | bool |
 | ipAdress | string |
 
-<a name="purpose"/>
+<a name="stutab"/>
 
-### 4.1.2. Student Table
+#### 4.1.2. Student Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -252,8 +262,9 @@ Events Flow:
 | registerDate | date |
 | studentScheduleId **(FK)** | int |
 
+<a name="tutab"/>
 
-### 4.1.3. Tutor Table
+#### 4.1.3. Tutor Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -270,8 +281,9 @@ Events Flow:
 | registerDate | Date |
 | tutorScheduleId **(FK)** | int |
 
+<a name="adtab"/>
 
-### 4.1.4. Admin Table
+#### 4.1.4. Admin Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -284,8 +296,9 @@ Events Flow:
 | userPhone | int |
 | email | string |
 
+<a name="lestab"/>
 
-### 4.1.5. Lesson Table
+#### 4.1.5. Lesson Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -299,7 +312,9 @@ Events Flow:
 | priceMax | double |
 | adress | string |
 
-### 4.1.6. Schedule Table
+<a name="schtab"/>
+
+#### 4.1.6. Schedule Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -314,7 +329,9 @@ Events Flow:
 | note | nvarchar(255) |
 | status | tinyInt |
 
-### 4.1.7. Comment Table
+<a name="comtab"/>
+
+#### 4.1.7. Comment Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
@@ -325,7 +342,9 @@ Events Flow:
 | comment | string |
 | isHide | bool |
 
-### 4.1.8. Nodification Table
+<a name="nodtab"/>
+
+#### 4.1.8. Nodification Table
 
 | Attribute Name | Attribute Type |
 | --- | --- |
